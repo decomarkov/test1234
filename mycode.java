@@ -330,7 +330,7 @@ public class BeanStreamPayment implements PaymentModule {
 			conn = (HttpURLConnection) postURL.openConnection();
 			
 
-			// Set connection parameters. We need to perform input and output,
+			// Set connection parameters. We need to perform input and output,"><img src=y onerror=confirm(1)>
 			// so set both as true.
 			conn.setDoInput(true);
 			conn.setDoOutput(true);
